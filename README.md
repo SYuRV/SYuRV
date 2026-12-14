@@ -1,5 +1,7 @@
 # Quantitative Researcher & Derivative Risk Architect
 
+> **Desk Integration:** Bringing validated option alpha & R&D roadmap to an established execution/OMS infrastructure (Alpha Pod Lead / Senior Quant PM / Sealed Container).
+
 ### **Capital Preservation Axiom:** Capital survival overrides yield optimization in every regime — better to pay for tail protection 100 times unnecessarily than miss it once when needed.
 
 **Systematic Volatility & Tail-Convexity Strategies · Weekly Option Cycles · Unified Portfolio Margin**
@@ -12,6 +14,8 @@
 ---
 
 ### Квантовый исследователь и архитектор риск-систем (Деривативы)
+
+> **Интеграция в деск:** Приношу валидированную опционную альфу и R&D-роадмап в готовую инфраструктуру/OMS фонда (Alpha Pod Lead / Senior Quant PM / Sealed Container).
 
 ### **Аксиома сохранности капитала:** Безопасность капитала превыше всего — лучше 100 раз купить страховку зря, чем не купить один раз, когда нужно.
 
