@@ -2,6 +2,7 @@
 
 # Quantitative Researcher & Derivative Risk Architect
 
+> [!IMPORTANT]
 > ***Capital survival overrides yield optimization in every regime — better to pay for tail protection 100 times unnecessarily than miss it once when needed.***
 
 
@@ -20,6 +21,7 @@
 
 # Прикладной квант-исследователь и архитектор риск-систем (Деривативы)
 
+> [!IMPORTANT]
 > ***Безопасность капитала превыше всего — лучше 100 раз купить страховку зря, чем не купить один раз, когда нужно.***
 
 
