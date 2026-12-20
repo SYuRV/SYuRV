@@ -2,10 +2,10 @@
 
 # Quantitative Researcher & Derivative Risk Architect
 
-### **Capital survival overrides yield optimization in every regime — better to pay for tail protection 100 times unnecessarily than miss it once when needed.**
+> ### **Capital survival overrides yield optimization in every regime — better to pay for tail protection 100 times unnecessarily than miss it once when needed.**
 
 
-**Applied Quant Researcher & Strategy Author · Self-Funded Tail Convexity & Systematic Volatility · Unified Portfolio Margin**
+**Systematic Crypto Volatility & Tail-Convexity · Weekly Option Cycles · Unified Portfolio Margin**
 
 - **Flagship Framework:** **SHIELD v5** — systematic delta-neutral option framework built on a battle-tested discretionary methodology from US equity index options and engineered for crypto derivatives (+67.5% Blind OOS CAGR | -1.7% MaxDD (Weekly NAV) / -4.2% (Aug '24 1s-Tick Intraday) | Sharpe 2.05 W / 2.44 5Y DDQ).
 - **Domain Focus:** **7+ years** researching and trading multi-leg option structures (US index & volatility options, arbitrage-free SVI/SSVI surfaces, second-order Greeks) and **18+ years** in financial market risk analytics.
@@ -19,10 +19,10 @@
 
 # Прикладной квант-исследователь и архитектор риск-систем (Деривативы)
 
-### **Безопасность капитала превыше всего — лучше 100 раз купить страховку зря, чем не купить один раз, когда нужно.**
+> ### **Безопасность капитала превыше всего — лучше 100 раз купить страховку зря, чем не купить один раз, когда нужно.**
 
 
-**Прикладной квант-исследователь и автор стратегии · Self-Funded Tail Convexity · Unified Portfolio Margin**
+**Систематическая волатильность и хвостовая выпуклость (Tail Convexity) · Недельные циклы · Unified Portfolio Margin**
 
 - **Флагманский фреймворк:** **SHIELD v5** — систематический дельта-нейтральный опционный фреймворк, построенный на проверенной методологии индексных опционов США и адаптированный под крипто-деривативы (+67.5% Blind OOS CAGR | -1.7% MaxDD (Weekly NAV) / -4.2% (Aug '24 1s-Tick Intraday) | Sharpe 2.05 W / 2.44 5Y DDQ).
 - **Профильный опыт:** **7+ лет** исследования и торговли многоногими опционными структурами (индексные опционы США и опционы на волатильность, безарбитражные поверхности SVI/SSVI, греки 2-го порядка) и **18+ лет** в анализе финансовых рынков и управлении рисками.
