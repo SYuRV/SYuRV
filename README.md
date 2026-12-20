@@ -2,7 +2,7 @@
 
 # Quantitative Researcher & Derivative Risk Architect
 
-> ### **Capital survival overrides yield optimization in every regime — better to pay for tail protection 100 times unnecessarily than miss it once when needed.**
+> ***Capital survival overrides yield optimization in every regime — better to pay for tail protection 100 times unnecessarily than miss it once when needed.***
 
 
 **Systematic Crypto Volatility & Tail-Convexity · Weekly Option Cycles · Unified Portfolio Margin**
@@ -20,7 +20,7 @@
 
 # Прикладной квант-исследователь и архитектор риск-систем (Деривативы)
 
-> ### **Безопасность капитала превыше всего — лучше 100 раз купить страховку зря, чем не купить один раз, когда нужно.**
+> ***Безопасность капитала превыше всего — лучше 100 раз купить страховку зря, чем не купить один раз, когда нужно.***
 
 
 **Систематическая волатильность и хвостовая выпуклость (Tail Convexity) · Недельные циклы · Unified Portfolio Margin**
